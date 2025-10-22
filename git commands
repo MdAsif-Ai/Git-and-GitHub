@@ -1,0 +1,184 @@
+
+---
+
+# 🖥️ Terminal Commands (Bash / Linux / macOS)
+
+### 📂 File System Navigation
+
+| Command     | Description                               |
+| ----------- | ----------------------------------------- |
+| `pwd`       | Show current working directory            |
+| `ls`        | List directory contents                   |
+| `ls -a`     | List **all** files including hidden files |
+| `ls -l`     | List with **detailed file info**          |
+| `cd folder` | Change directory                          |
+| `cd ..`     | Go up one level                           |
+| `cd ~`      | Go to home directory                      |
+| `cd -`      | Switch to previous directory              |
+
+### 📁 File/Folder Operations
+
+| Command                   | Description                       |
+| ------------------------- | --------------------------------- |
+| `mkdir foldername`        | Create new directory              |
+| `mkdir -p dir1/dir2`      | Create nested directories         |
+| `touch filename`          | Create new file                   |
+| `echo "text" > file.txt`  | Write text to a file (overwrites) |
+| `echo "text" >> file.txt` | Append text to file               |
+| `cat file.txt`            | Display file contents             |
+| `rm file.txt`             | Delete a file                     |
+| `rm -r foldername`        | Delete directory recursively      |
+| `cp file1 file2`          | Copy file                         |
+| `mv oldname newname`      | Rename or move a file             |
+
+---
+
+# 🧬 Basic Git Commands
+
+| Command                                              | Description                            |
+| ---------------------------------------------------- | -------------------------------------- |
+| `git init`                                           | Initialize a Git repo                  |
+| `git status`                                         | Check status of files                  |
+| `git add .`                                          | Stage all changes                      |
+| `git add file.txt`                                   | Stage a specific file                  |
+| `git commit -m "message"`                            | Commit changes with message            |
+| `git log`                                            | Show commit history                    |
+| `git log --oneline`                                  | Condensed log (useful for history)     |
+| `git config --global user.name "Name"`               | Set global Git username                |
+| `git config --global user.email "email@example.com"` | Set global email                       |
+| `.gitignore`                                         | File specifying what to ignore in repo |
+
+---
+
+# 🌿 Git Branching
+
+| Command                           | Description                   |
+| --------------------------------- | ----------------------------- |
+| `git branch`                      | List all branches             |
+| `git branch branch-name`          | Create new branch             |
+| `git switch branch-name`          | Switch to branch              |
+| `git switch -c new-branch`        | Create and switch to branch   |
+| `git merge branch-name`           | Merge branch into current one |
+| `git diff`                        | Show unstaged changes         |
+| `git diff --staged` or `--cached` | Show staged changes           |
+| `git diff branch1..branch2`       | Compare two branches          |
+| `git branch -d branch-name`       | Delete a branch               |
+| `git branch -r`                   | Show remote branches          |
+
+---
+
+# 📦 Git Stash
+
+| Command           | Description                 |
+| ----------------- | --------------------------- |
+| `git stash`       | Save uncommitted changes    |
+| `git stash pop`   | Apply and remove from stash |
+| `git stash apply` | Apply stash (keeps it)      |
+| `git stash list`  | List stash entries          |
+| `git stash drop`  | Delete latest stash         |
+| `git stash clear` | Remove all stashes          |
+
+---
+
+# ♻️ Undoing Changes
+
+| Command                                | Description                     |
+| -------------------------------------- | ------------------------------- |
+| `git checkout -- file.txt`             | Discard changes in file         |
+| `git restore file.txt`                 | Restore file from last commit   |
+| `git restore --staged file.txt`        | Unstage file                    |
+| `git reset`                            | Unstage all staged files        |
+| `git reset --hard`                     | Remove all changes (dangerous)  |
+| `git revert commit_hash`               | Undo a commit (creates new one) |
+| `git checkout HEAD~1`                  | Go back one commit              |
+| `git restore --source HEAD~2 file.txt` | Restore file from 2 commits ago |
+| `git switch -`                         | Switch to previous branch       |
+
+---
+
+# 🌐 GitHub Remote
+
+| Command                                                      | Description               |
+| ------------------------------------------------------------ | ------------------------- |
+| `git clone url`                                              | Clone a repo              |
+| `git remote -v`                                              | Show current remotes      |
+| `git remote add origin url`                                  | Add remote origin         |
+| `git remote rename old new`                                  | Rename a remote           |
+| `git remote remove name`                                     | Remove a remote           |
+| `git push origin branch`                                     | Push branch to remote     |
+| `git push -u origin branch`                                  | Push and track upstream   |
+| `git fetch origin`                                           | Fetch updates from remote |
+| `git pull`                                                   | Fetch + merge from origin |
+| `git remote set-url origin git@github.com:username/repo.git` | Change remote URL         |
+
+---
+
+# 🔁 Rebasing
+
+| Command                       | Description                       |
+| ----------------------------- | --------------------------------- |
+| `git checkout feature-branch` | Switch to your feature branch     |
+| `git rebase master`           | Reapply commits on top of master  |
+| `git rebase -i HEAD~3`        | Interactive rebase last 3 commits |
+| `git commit --amend`          | Modify last commit                |
+
+---
+
+# 🏷️ Git Tags
+
+| Command                        | Description            |
+| ------------------------------ | ---------------------- |
+| `git tag`                      | List tags              |
+| `git tag -l "pattern*"`        | Search tags            |
+| `git tag v1.0`                 | Create lightweight tag |
+| `git tag -a v1.0 -m "message"` | Create annotated tag   |
+| `git tag -d tagname`           | Delete local tag       |
+| `git push origin v1.0`         | Push single tag        |
+| `git push origin --tags`       | Push all tags          |
+
+---
+
+# 🔢 Git Objects & Hashing
+
+| Command                  | Description                 |                          |
+| ------------------------ | --------------------------- | ------------------------ |
+| `echo "text"             | git hash-object --stdin`    | Show SHA-1 hash          |
+| `echo "text"             | git hash-object --stdin -w` | Write object to database |
+| `git cat-file -p <hash>` | View content of Git object  |                          |
+
+---
+
+# 🧠 Git Reflog (History of HEAD)
+
+| Command                    | Description                   |
+| -------------------------- | ----------------------------- |
+| `git reflog`               | Show all HEAD movements       |
+| `git reflog show HEAD@{2}` | Show specific point in reflog |
+| `git checkout HEAD@{1}`    | Restore to previous state     |
+
+---
+
+# 🔧 Git Aliases
+
+| Command                                    | Description                         |
+| ------------------------------------------ | ----------------------------------- |
+| `git config --global alias.co checkout`    | Shortcut: `git co` = `git checkout` |
+| `git config --global alias.st status`      | Shortcut: `git st` = `git status`   |
+| `git config --global alias.cm "commit -m"` | Custom commit alias                 |
+| `cat ~/.gitconfig`                         | View config and aliases             |
+
+---
+
+# ✅ Extra Useful Git Commands
+
+| Command                       | Description                        |
+| ----------------------------- | ---------------------------------- |
+| `git cherry-pick commit-hash` | Apply a specific commit            |
+| `git clean -fd`               | Remove untracked files/directories |
+| `git shortlog -sn`            | Show commits by author             |
+| `git blame file.txt`          | Show line-by-line commit history   |
+| `git show commit-hash`        | Show commit details                |
+| `git archive`                 | Create archive of repo or branch   |
+
+---
+
